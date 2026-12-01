@@ -4,17 +4,13 @@ Author: <Melendez,Jacob>
 Created: <11/18/2026>
 Instructor: Burgess
 """
-x = 0
-y = 1
-t=x+y
-x=y
-y=t
-x,y=y,x+y
 def n_fibonacci():
+    x = 0
+    y = 1
     n = int(input ("input a non-negative whole number: "))
     for _ in range (n):
         print (x)
-
+        x, y = y, x + y
 
 
 #You should not need to change any code below this point
